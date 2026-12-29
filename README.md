@@ -19,7 +19,7 @@ The table excludes monthly plans. Add those plans divided by monthly orders to g
 
 **Differences from the interactive tool, December 28, 2026:**
 
-- Gumroad's direct fee is 10% + $0.50. [Gumroad Help Center](https://gumroad.com/help/article/66-gumroads-fees) states that this excludes credit card processing of 2.9% + $0.30 and PayPal fees. The interactive tool shows only $3.50 for a $30 direct sale. This library includes credit card processing by default.
+- Gumroad's direct fee is 10% + $0.50. [Gumroad Help Center](https://gumroad.com/help/article/66-gumroads-fees) states that this excludes credit card processing of 2.9% + $0.30 and PayPal fees. This library and the interactive tool include card processing ($4.67 on a $30 direct sale).
 - [Etsy](https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy) caps Offsite Ads at $100 per order. This library applies that cap; the interactive tool does not.
 
 ## Data
