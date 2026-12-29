@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data or software, please cite it as below."
+type: software
+title: "Platform Fee Teardown"
+authors:
+  - name: "CryptoMouse"
+url: "https://crypto-mouse.com/platform-fee-teardown/"
+repository-code: "https://github.com/cryptomousehq/platform-fee-teardown"
+version: "1.0.0"
+date-released: 2026-12-28
+license: MIT
+keywords:
+  - platform-fees
+  - ecommerce
+  - shopify
+  - etsy
+  - amazon
+  - gumroad
+  - stripe
+  - python
