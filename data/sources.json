@@ -1,0 +1,79 @@
+{
+  "verified": "2026-12-28",
+  "currency": "USD",
+  "interactive_tool": "https://crypto-mouse.com/platform-fee-teardown/",
+  "sources": [
+    {
+      "id": "shopify",
+      "title": "Shopify Pricing",
+      "url": "https://www.shopify.com/pricing",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "etsy_basic",
+      "title": "Etsy Fee Basics",
+      "url": "https://help.etsy.com/hc/en-us/articles/360035902374-Etsy-Fee-Basics",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "etsy_fees",
+      "title": "Etsy Fees and Taxes",
+      "url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "etsy_pay",
+      "title": "Etsy Payment Processing Fees",
+      "url": "https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "amazon",
+      "title": "Amazon Selling Pricing",
+      "url": "https://sell.amazon.com/pricing",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "gumroad",
+      "title": "Gumroad Pricing",
+      "url": "https://gumroad.com/pricing",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "gumroad_help",
+      "title": "Gumroad Help Center — Gumroad's fees",
+      "url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "stripe",
+      "title": "Stripe Pricing",
+      "url": "https://stripe.com/pricing",
+      "checked": "2026-12-28",
+      "status": "verified_primary",
+      "notes": ""
+    },
+    {
+      "id": "cryptomouse",
+      "title": "CryptoMouse Platform Fee Teardown",
+      "url": "https://crypto-mouse.com/platform-fee-teardown/",
+      "checked": "2026-12-28",
+      "status": "live_tool_page",
+      "notes": "Calculator defaults and formulas."
+    }
+  ]
+}

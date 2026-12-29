@@ -1,0 +1,10 @@
+id,title,url,checked,status,notes
+shopify,Shopify Pricing,https://www.shopify.com/pricing,2026-12-28,verified_primary,
+etsy_basic,Etsy Fee Basics,https://help.etsy.com/hc/en-us/articles/360035902374-Etsy-Fee-Basics,2026-12-28,verified_primary,
+etsy_fees,Etsy Fees and Taxes,https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy,2026-12-28,verified_primary,
+etsy_pay,Etsy Payment Processing Fees,https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy,2026-12-28,verified_primary,
+amazon,Amazon Selling Pricing,https://sell.amazon.com/pricing,2026-12-28,verified_primary,
+gumroad,Gumroad Pricing,https://gumroad.com/pricing,2026-12-28,verified_primary,
+gumroad_help,Gumroad Help Center — Gumroad's fees,https://gumroad.com/help/article/66-gumroads-fees,2026-12-28,verified_primary,
+stripe,Stripe Pricing,https://stripe.com/pricing,2026-12-28,verified_primary,
+cryptomouse,CryptoMouse Platform Fee Teardown,https://crypto-mouse.com/platform-fee-teardown/,2026-12-28,live_tool_page,Calculator defaults and formulas.

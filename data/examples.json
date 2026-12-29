@@ -1,0 +1,31 @@
+{
+  "verified": "2026-12-28",
+  "currency": "USD",
+  "interactive_tool": "https://crypto-mouse.com/platform-fee-teardown/",
+  "examples": [
+    {
+      "id": "add_on",
+      "order_price": 10,
+      "monthly_orders": 100,
+      "source_url": "https://crypto-mouse.com/platform-fee-teardown/"
+    },
+    {
+      "id": "standard",
+      "order_price": 30,
+      "monthly_orders": 100,
+      "source_url": "https://crypto-mouse.com/platform-fee-teardown/"
+    },
+    {
+      "id": "mid_ticket",
+      "order_price": 75,
+      "monthly_orders": 100,
+      "source_url": "https://crypto-mouse.com/platform-fee-teardown/"
+    },
+    {
+      "id": "high_ticket",
+      "order_price": 150,
+      "monthly_orders": 100,
+      "source_url": "https://crypto-mouse.com/platform-fee-teardown/"
+    }
+  ]
+}

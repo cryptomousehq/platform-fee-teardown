@@ -1,0 +1,5 @@
+id,order_price,monthly_orders,source_url
+add_on,10,100,https://crypto-mouse.com/platform-fee-teardown/
+standard,30,100,https://crypto-mouse.com/platform-fee-teardown/
+mid_ticket,75,100,https://crypto-mouse.com/platform-fee-teardown/
+high_ticket,150,100,https://crypto-mouse.com/platform-fee-teardown/
